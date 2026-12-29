@@ -1,6 +1,6 @@
 {
   "name": "xread",
-  "mcpName": "io.github.xread-api/xread",
+  "mcpName": "dev.xread/xread",
   "version": "0.2.0",
   "description": "Read X (Twitter) posts, full threads, X Articles, search and live web research from CLI or MCP for AI agents. Works keyless for single reads, zero dependencies.",
   "keywords": [

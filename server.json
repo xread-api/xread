@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.xread-api/xread",
+  "name": "dev.xread/xread",
   "title": "XRead",
   "description": "Read X/Twitter posts, threads, X Articles, search & web via 16 MCP tools. $0.099/1K tweets.",
   "version": "0.2.0",
