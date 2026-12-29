@@ -1,0 +1,63 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xread-api/xread",
+  "title": "XRead",
+  "description": "Read X/Twitter posts, threads, X Articles, search & web via 16 MCP tools. $0.099/1K tweets.",
+  "version": "0.2.0",
+  "websiteUrl": "https://xread.dev",
+  "repository": {
+    "url": "https://github.com/xread-api/xread",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xread.dev/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "XRead API key from https://xread.dev/signup (1,000 free starter credits).",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string",
+          "placeholder": "xr_live_..."
+        }
+      ]
+    },
+    {
+      "type": "sse",
+      "url": "https://xread.dev/mcp/sse",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "XRead API key from https://xread.dev/signup (1,000 free starter credits).",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string",
+          "placeholder": "xr_live_..."
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "xread",
+      "version": "0.2.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "XREAD_API_KEY",
+          "description": "Optional API key for full search, timelines and watchers. Single tweet, thread and X Article reads work without a key.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

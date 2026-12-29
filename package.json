@@ -1,0 +1,55 @@
+{
+  "name": "xread",
+  "mcpName": "io.github.xread-api/xread",
+  "version": "0.2.0",
+  "description": "Read X (Twitter) posts, full threads, X Articles, search and live web research from CLI or MCP for AI agents. Works keyless for single reads, zero dependencies.",
+  "keywords": [
+    "x",
+    "twitter",
+    "cli",
+    "mcp",
+    "model-context-protocol",
+    "search",
+    "ai-agents",
+    "agent-skills",
+    "llm",
+    "web-search",
+    "x-articles",
+    "x402",
+    "claude-code",
+    "cursor",
+    "codex",
+    "windsurf",
+    "openclaw"
+  ],
+  "homepage": "https://xread.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xread-api/xread.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xread-api/xread/issues"
+  },
+  "license": "MIT",
+  "author": "XRead Contributors <dev@xread.dev>",
+  "type": "module",
+  "bin": {
+    "xread": "./bin/xread.mjs"
+  },
+  "files": [
+    "bin/xread.mjs",
+    "SKILL.md",
+    "skills/xread/SKILL.md",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "sync-skill": "node scripts/sync-skill.mjs",
+    "check-skill": "node scripts/sync-skill.mjs --check"
+  }
+}
