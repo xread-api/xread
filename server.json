@@ -43,7 +43,7 @@
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "xread",
+      "identifier": "@xread/cli",
       "version": "0.2.0",
       "runtimeHint": "npx",
       "transport": {

@@ -10,17 +10,17 @@ Read X (Twitter) posts, full threads, long-form X Articles, search, and live web
 
 ```bash
 # 1. Read any X post, full thread, or long-form X Article - no API key needed
-npx xread tweet https://x.com/user/status/1234567890
+npx @xread/cli tweet https://x.com/user/status/1234567890
 
 # 2. Search X with signal ranking and token budgeting (get 1,000 free credits at https://xread.dev/signup)
-npx xread search "ai agents" -n 10
+npx @xread/cli search "ai agents" -n 10
 ```
 
 ### Other Install Options
 
 ```bash
 # Global npm install
-npm i -g xread
+npm i -g @xread/cli
 
 # Standalone SHA-256 verified installer (Node.js 18+, no npm needed)
 curl -q -fsS --proto '=https' https://xread.dev/install.sh | sh

@@ -1385,7 +1385,7 @@ describe('binary', () => {
     const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
     assert.equal(pkg.dependencies, undefined);
     assert.equal(pkg.version, VERSION);
-    assert.deepEqual(pkg.bin, { xread: './bin/xread.mjs' });
+    assert.deepEqual(pkg.bin, { xread: 'bin/xread.mjs' });
   });
 
   test('package files are free of local paths, private IPs and forbidden punctuation', () => {

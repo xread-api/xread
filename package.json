@@ -1,5 +1,5 @@
 {
-  "name": "xread",
+  "name": "@xread/cli",
   "mcpName": "dev.xread/xread",
   "version": "0.2.0",
   "description": "Read X (Twitter) posts, full threads, X Articles, search and live web research from CLI or MCP for AI agents. Works keyless for single reads, zero dependencies.",
@@ -34,7 +34,7 @@
   "author": "XRead Contributors <dev@xread.dev>",
   "type": "module",
   "bin": {
-    "xread": "./bin/xread.mjs"
+    "xread": "bin/xread.mjs"
   },
   "files": [
     "bin/xread.mjs",
